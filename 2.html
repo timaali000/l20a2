@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>variables in js</title>
+    </head>
+    <body>
+        <center>
+            <h1>Scope of variables in Functions</h1>
+            <button type="button" onclick="myFunction()">Click Me!</button>
+            <p id="result1"></p>
+            <p id="result2"></p>
+            <script>
+
+                function myFunction() {
+                    var a = 6;
+                    document.getElementById("result1").innerHTML = a * a;
+
+                    var b = 9;
+                    document.getElementById("result2").innerHTML = b * b;
+                }
+                </script>
+        </center>
+    </body>
+</html>
